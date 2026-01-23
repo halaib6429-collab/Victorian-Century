@@ -40,7 +40,7 @@
 /* start header */
 .header{
     height: 100vh;
-    background-image: url(../images/background.png);
+    background-image: url(images/background.png);
     background-repeat: no-repeat;
     background-size: cover;
     margin: 0;
@@ -242,7 +242,7 @@
 /* end header */
 /* start sec1 */
 .sec1{
-    background-image: url("../images/sec1.png");
+    background-image: url("images/sec1.png");
     background-repeat: no-repeat;
     background-size: cover;
     padding: 0;
@@ -339,7 +339,7 @@
 /* end sec1 */
 /* start sec2 */
 .sec2{
-    background-image: url(../images/sec1.png);
+    background-image: url(images/sec1.png);
     background-repeat: no-repeat;
     background-size: cover;
     padding: 10px;
@@ -413,7 +413,7 @@
     padding: 0;
     margin: auto;
     text-align: left;
-    background-image: url(../images/sec1.png);
+    background-image: url(images/sec1.png);
     background-repeat: no-repeat;
     background-size: cover;
     height: 100vh;
@@ -505,7 +505,7 @@
     padding: 0;
     margin: auto;
     text-align: left;
-    background-image: url(../images/sec1.png);
+    background-image: url(images/sec1.png);
     background-repeat: no-repeat;
     background-size: cover;
     height: 100vh;
@@ -574,7 +574,7 @@
     padding: 0;
     margin: auto;
     text-align: left;
-    background-image: url(../images/sec1.png);
+    background-image: url(images/sec1.png);
     background-repeat: no-repeat;
     background-size: cover;
     height: 100vh;
@@ -638,7 +638,7 @@
     padding: 0;
     margin: auto;
     text-align: left;
-    background-image: url(../images/background.png);
+    background-image: url(images/background.png);
     background-repeat: no-repeat;
     background-size: cover;
     height: 35vh;
@@ -691,7 +691,7 @@
     padding: 0;
     margin: auto;
     text-align: left;
-    background-image: url(../images/sec1.png);
+    background-image: url(images/sec1.png);
     background-repeat: no-repeat;
     background-size: cover;
     height: 100vh;
@@ -855,7 +855,7 @@
     padding: 0;
     margin: auto;
     text-align: left;
-    background-image: url(../images/sec1.png);
+    background-image: url(images/sec1.png);
     background-repeat: no-repeat;
     background-size: cover;
     height: 110vh;
@@ -932,7 +932,7 @@
     padding: 0;
     margin: auto;
     text-align: left;
-    background-image: url(../images/sec1.png);
+    background-image: url(images/sec1.png);
     background-repeat: no-repeat;
     background-size: cover;
     height: 100vh;
@@ -1026,7 +1026,7 @@
 /* start footer */
 .footer{
     text-align: center;
-    background-image: url("../images/bc1c0ac7d0e139853579a92b837d624c.jpg");
+    background-image: url("images/bc1c0ac7d0e139853579a92b837d624c.jpg");
     background-attachment: fixed;
     background-size: cover;
     position: relative;
@@ -1071,3 +1071,4 @@
 }
 
 /* end footer */
+
